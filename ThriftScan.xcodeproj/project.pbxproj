@@ -1,0 +1,495 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BF0000000000000000000001 /* ThriftScanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000001 /* ThriftScanApp.swift */; };
+		BF0000000000000000000002 /* AnalysisResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000002 /* AnalysisResponse.swift */; };
+		BF0000000000000000000003 /* ScanRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000003 /* ScanRecord.swift */; };
+		BF0000000000000000000004 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000004 /* AppSettings.swift */; };
+		BF0000000000000000000005 /* PhotoStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000005 /* PhotoStorageService.swift */; };
+		BF0000000000000000000006 /* AnalysisAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000006 /* AnalysisAPIClient.swift */; };
+		BF0000000000000000000007 /* MockAnalysisProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000007 /* MockAnalysisProvider.swift */; };
+		BF0000000000000000000008 /* ItemAnalysisService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000008 /* ItemAnalysisService.swift */; };
+		BF0000000000000000000009 /* NewScanFlowViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000009 /* NewScanFlowViewModel.swift */; };
+		BF000000000000000000000A /* ScanHistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000000A /* ScanHistoryViewModel.swift */; };
+		BF000000000000000000000B /* CameraImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000000B /* CameraImagePicker.swift */; };
+		BF000000000000000000000C /* PhotoPickerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000000C /* PhotoPickerScreen.swift */; };
+		BF000000000000000000000D /* PriceInputScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000000D /* PriceInputScreen.swift */; };
+		BF000000000000000000000E /* AnalysisResultScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000000E /* AnalysisResultScreen.swift */; };
+		BF000000000000000000000F /* AnalysisSummaryContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000000F /* AnalysisSummaryContent.swift */; };
+		BF0000000000000000000010 /* HistoryDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000010 /* HistoryDetailScreen.swift */; };
+		BF0000000000000000000011 /* HistoryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000011 /* HistoryScreen.swift */; };
+		BF0000000000000000000012 /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000012 /* SettingsScreen.swift */; };
+		BF0000000000000000000013 /* NewScanFlowRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000013 /* NewScanFlowRootView.swift */; };
+		BF0000000000000000000014 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000014 /* MainTabView.swift */; };
+		BF0000000000000000000015 /* RecommendationBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000015 /* RecommendationBanner.swift */; };
+		BF0000000000000000000016 /* ScanRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000016 /* ScanRoute.swift */; };
+		BF0000000000000000000017 /* MockResponse.json in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000017 /* MockResponse.json */; };
+		BF0000000000000000000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000018 /* Assets.xcassets */; };
+		BF0000000000000000000019 /* AnalyzeItemRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR0000000000000000000019 /* AnalyzeItemRequest.swift */; };
+		BF000000000000000000001A /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FR000000000000000000001A /* PersistenceController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FR0000000000000000000001 /* ThriftScanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThriftScanApp.swift; sourceTree = "<group>"; };
+		FR0000000000000000000002 /* AnalysisResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisResponse.swift; sourceTree = "<group>"; };
+		FR0000000000000000000003 /* ScanRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanRecord.swift; sourceTree = "<group>"; };
+		FR0000000000000000000004 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		FR0000000000000000000005 /* PhotoStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoStorageService.swift; sourceTree = "<group>"; };
+		FR0000000000000000000006 /* AnalysisAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisAPIClient.swift; sourceTree = "<group>"; };
+		FR0000000000000000000007 /* MockAnalysisProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAnalysisProvider.swift; sourceTree = "<group>"; };
+		FR0000000000000000000008 /* ItemAnalysisService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemAnalysisService.swift; sourceTree = "<group>"; };
+		FR0000000000000000000009 /* NewScanFlowViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewScanFlowViewModel.swift; sourceTree = "<group>"; };
+		FR000000000000000000000A /* ScanHistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanHistoryViewModel.swift; sourceTree = "<group>"; };
+		FR000000000000000000000B /* CameraImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraImagePicker.swift; sourceTree = "<group>"; };
+		FR000000000000000000000C /* PhotoPickerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoPickerScreen.swift; sourceTree = "<group>"; };
+		FR000000000000000000000D /* PriceInputScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PriceInputScreen.swift; sourceTree = "<group>"; };
+		FR000000000000000000000E /* AnalysisResultScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisResultScreen.swift; sourceTree = "<group>"; };
+		FR000000000000000000000F /* AnalysisSummaryContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalysisSummaryContent.swift; sourceTree = "<group>"; };
+		FR0000000000000000000010 /* HistoryDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryDetailScreen.swift; sourceTree = "<group>"; };
+		FR0000000000000000000011 /* HistoryScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryScreen.swift; sourceTree = "<group>"; };
+		FR0000000000000000000012 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
+		FR0000000000000000000013 /* NewScanFlowRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewScanFlowRootView.swift; sourceTree = "<group>"; };
+		FR0000000000000000000014 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		FR0000000000000000000015 /* RecommendationBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecommendationBanner.swift; sourceTree = "<group>"; };
+		FR0000000000000000000016 /* ScanRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanRoute.swift; sourceTree = "<group>"; };
+		FR0000000000000000000017 /* MockResponse.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = MockResponse.json; sourceTree = "<group>"; };
+		FR0000000000000000000018 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FR0000000000000000000019 /* AnalyzeItemRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyzeItemRequest.swift; sourceTree = "<group>"; };
+		FR000000000000000000001A /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		PROD000000000000000000001 /* ThriftScan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThriftScan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FWK000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		ROOT000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				GRP000000000000000000001 /* ThriftScan */,
+				GRP000000000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				PROD000000000000000000001 /* ThriftScan.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000001 /* ThriftScan */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000001 /* ThriftScanApp.swift */,
+				GRP000000000000000000003 /* Models */,
+				GRP000000000000000000004 /* Services */,
+				GRP000000000000000000005 /* ViewModels */,
+				GRP000000000000000000006 /* Views */,
+				GRP000000000000000000007 /* Navigation */,
+				GRP00000000000000000000A /* Persistence */,
+				GRP000000000000000000008 /* Resources */,
+				FR0000000000000000000018 /* Assets.xcassets */,
+			);
+			path = ThriftScan;
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000002 /* AnalysisResponse.swift */,
+				FR0000000000000000000019 /* AnalyzeItemRequest.swift */,
+				FR0000000000000000000003 /* ScanRecord.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		GRP00000000000000000000A /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000001A /* PersistenceController.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000004 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000004 /* AppSettings.swift */,
+				FR0000000000000000000005 /* PhotoStorageService.swift */,
+				FR0000000000000000000006 /* AnalysisAPIClient.swift */,
+				FR0000000000000000000007 /* MockAnalysisProvider.swift */,
+				FR0000000000000000000008 /* ItemAnalysisService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000005 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000009 /* NewScanFlowViewModel.swift */,
+				FR000000000000000000000A /* ScanHistoryViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FR000000000000000000000B /* CameraImagePicker.swift */,
+				FR000000000000000000000C /* PhotoPickerScreen.swift */,
+				FR000000000000000000000D /* PriceInputScreen.swift */,
+				FR000000000000000000000E /* AnalysisResultScreen.swift */,
+				FR000000000000000000000F /* AnalysisSummaryContent.swift */,
+				FR0000000000000000000010 /* HistoryDetailScreen.swift */,
+				FR0000000000000000000011 /* HistoryScreen.swift */,
+				FR0000000000000000000012 /* SettingsScreen.swift */,
+				FR0000000000000000000013 /* NewScanFlowRootView.swift */,
+				FR0000000000000000000014 /* MainTabView.swift */,
+				GRP000000000000000000009 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000009 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000015 /* RecommendationBanner.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000007 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000016 /* ScanRoute.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		GRP000000000000000000008 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FR0000000000000000000017 /* MockResponse.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		TGT000000000000000000001 /* ThriftScan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFG000000000000000000003 /* Build configuration list for PBXNativeTarget "ThriftScan" */;
+			buildPhases = (
+				SRC000000000000000000001 /* Sources */,
+				FWK000000000000000000001 /* Frameworks */,
+				RES000000000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ThriftScan;
+			productName = ThriftScan;
+			productReference = PROD000000000000000000001 /* ThriftScan.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		PRJ000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					TGT000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = CFG000000000000000000001 /* Build configuration list for PBXProject "ThriftScan" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = ROOT000000000000000000001;
+			productRefGroup = GRP000000000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				TGT000000000000000000001 /* ThriftScan */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		RES000000000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000017 /* MockResponse.json in Resources */,
+				BF0000000000000000000018 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		SRC000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF0000000000000000000001 /* ThriftScanApp.swift in Sources */,
+				BF0000000000000000000002 /* AnalysisResponse.swift in Sources */,
+				BF0000000000000000000003 /* ScanRecord.swift in Sources */,
+				BF0000000000000000000004 /* AppSettings.swift in Sources */,
+				BF0000000000000000000005 /* PhotoStorageService.swift in Sources */,
+				BF0000000000000000000006 /* AnalysisAPIClient.swift in Sources */,
+				BF0000000000000000000007 /* MockAnalysisProvider.swift in Sources */,
+				BF0000000000000000000008 /* ItemAnalysisService.swift in Sources */,
+				BF0000000000000000000009 /* NewScanFlowViewModel.swift in Sources */,
+				BF000000000000000000000A /* ScanHistoryViewModel.swift in Sources */,
+				BF000000000000000000000B /* CameraImagePicker.swift in Sources */,
+				BF000000000000000000000C /* PhotoPickerScreen.swift in Sources */,
+				BF000000000000000000000D /* PriceInputScreen.swift in Sources */,
+				BF000000000000000000000E /* AnalysisResultScreen.swift in Sources */,
+				BF000000000000000000000F /* AnalysisSummaryContent.swift in Sources */,
+				BF0000000000000000000010 /* HistoryDetailScreen.swift in Sources */,
+				BF0000000000000000000011 /* HistoryScreen.swift in Sources */,
+				BF0000000000000000000012 /* SettingsScreen.swift in Sources */,
+				BF0000000000000000000013 /* NewScanFlowRootView.swift in Sources */,
+				BF0000000000000000000014 /* MainTabView.swift in Sources */,
+				BF0000000000000000000015 /* RecommendationBanner.swift in Sources */,
+				BF0000000000000000000016 /* ScanRoute.swift in Sources */,
+				BF0000000000000000000019 /* AnalyzeItemRequest.swift in Sources */,
+				BF000000000000000000001A /* PersistenceController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		CFG000000000000000000011 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CFG000000000000000000012 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CFG000000000000000000021 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "ThriftScan uses the camera to photograph thrift items for resale analysis.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "ThriftScan uses your photo library so you can pick existing photos of items.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thriftscan.ThriftScan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CFG000000000000000000022 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "ThriftScan uses the camera to photograph thrift items for resale analysis.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "ThriftScan uses your photo library so you can pick existing photos of items.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thriftscan.ThriftScan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CFG000000000000000000001 /* Build configuration list for PBXProject "ThriftScan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG000000000000000000011 /* Debug */,
+				CFG000000000000000000012 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFG000000000000000000003 /* Build configuration list for PBXNativeTarget "ThriftScan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFG000000000000000000021 /* Debug */,
+				CFG000000000000000000022 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = PRJ000000000000000000001 /* Project object */;
+}

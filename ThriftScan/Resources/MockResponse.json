@@ -1,0 +1,28 @@
+{
+  "brand": "Patagonia",
+  "category": "Outerwear",
+  "item_type": "Nano Puff jacket",
+  "gender": "Men",
+  "color": "Forge Grey",
+  "material": "Recycled polyester ripstop",
+  "pattern": "Solid",
+  "style_keywords": ["outdoor", "lightweight insulation", "travel layer"],
+  "suggested_search_queries": [
+    "patagonia nano puff men's forge grey medium",
+    "nano puff jacket mens lightweight",
+    "patagonia synthetic puffer resale"
+  ],
+  "condition_checklist": [
+    "Verify zipper pulls and teeth",
+    "Check cuffs for pilling or stains",
+    "Inspect interior lining near shoulders",
+    "Confirm Patagonia logo crisp (watch for counterfeits)"
+  ],
+  "estimated_resale_low": 85,
+  "estimated_resale_high": 140,
+  "suggested_list_price": 119,
+  "expected_sale_price": 105,
+  "estimated_net_profit": 62,
+  "recommendation": "Buy",
+  "reasoning": "Mock payload: strong brand velocity with healthy margins at typical thrift prices under ~$45; verify authenticity and recent comparable sold listings before purchasing."
+}
